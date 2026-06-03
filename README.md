@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This repository is archived and read-only. The `create-milestones` skill is now maintained
+> as part of the **[Agent Playbook Suite](https://github.com/ArtRichards/agent-playbook-suite)**,
+> under [`plugins/agent-playbook-suite/skills/create-milestones/`](https://github.com/ArtRichards/agent-playbook-suite/tree/main/plugins/agent-playbook-suite/skills/create-milestones).
+> Install it via the suite plugin marketplace rather than cloning this repo. The
+> content below is historical and predates the risk-aware agentic-TDD upgrade.
+
 # create-milestones
 
 A Claude Code skill that creates, advances, and completes milestones for a project whose foundation work is done.
